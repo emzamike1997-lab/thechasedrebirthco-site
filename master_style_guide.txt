@@ -1,0 +1,45 @@
+THE CHASED REBIRTH CO. - MASTER BRAND IDENTITY GUIDE
+====================================================
+VERSION: 2.0 (Elite Tech Studio Edition)
+
+"We don't build websites. We architect digital rebirths."
+
+1. VISUAL PHILOSOPHY
+--------------------
+- EXTREME AIRINESS: Never crowd content. Sections must have 140px-160px vertical padding.
+- HIGH CONTRAST: Alternate between pure white and obsidian black (#0D0D0D) sections.
+- BOLD TYPOGRAPHY: Headlines must be massive (80px+) and tight (-3px tracking).
+
+2. DESIGN TOKENS
+----------------
+- PRIMARY FONT: 'Inter' (Google Fonts).
+- COLORS:
+    - Background (Light): #FFFFFF
+    - Background (Dark): #0D0D0D
+    - Primary Accent: #0070F3 (Electric Blue)
+    - Subtext: #666666
+- GEOMETRY:
+    - Buttons: 100px border-radius (Perfect Pills).
+    - Project Cards: 24px border-radius + soft box-shadow (0 30px 60px rgba(0,0,0,0.1)).
+    - Glassmorphism: backdrop-filter: blur(20px); background: rgba(255,255,255,0.12).
+
+3. MOTION & INTERACTION DNA
+---------------------------
+Every element must feel "Alive." 
+- SNAPPY ENTRANCE: Use `cubic-bezier(0.22, 1, 0.36, 1)` for all reveals.
+- SPRINGY CARDS: Use `cubic-bezier(0.34, 1.56, 0.64, 1)` for project card hovers.
+- INTERACTION: 
+    - Magnetic Buttons (0.3x mouse pull).
+    - Custom Cursor (35px ring with 0.1s lag).
+    - Smooth Section Pinning for feature storytelling.
+
+4. IMAGERY STANDARDS
+--------------------
+- Perspective mockups only (rotateY: -25deg).
+- High-fidelity UI assets with neon/glass accents.
+- No generic stock photos; use hyper-realistic tech renders.
+
+5. CLAUDE INJECTION INSTRUCTION
+-------------------------------
+When building new projects under this brand, prepended this guide to the prompt:
+"REFERENCE OUR BRAND STYLE GUIDE: [INSERT GUIDE CONTENT]. INSTRUCTION: Build the following project using the Chased Rebirth DNA."
