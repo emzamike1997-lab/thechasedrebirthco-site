@@ -11,6 +11,30 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
     <!-- Lucide Icons -->
     <script src="https://unpkg.com/lucide@latest"></script>
+<script>
+(function(){
+  var PROJECT_ID = window.location.hostname || 'unknown';
+  var REPORT_URL = 'https://sultry-doormat-rope.ngrok-free.dev/api/report-bug';
+  window.addEventListener('error', function(event) {
+    try {
+      fetch(REPORT_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'ngrok-skip-browser-warning': 'true' },
+        body: JSON.stringify({
+          project_id: PROJECT_ID,
+          url: window.location.href,
+          error_type: 'javascript',
+          error_message: event.message,
+          stack_trace: event.error ? event.error.stack : null,
+          user_agent: navigator.userAgent,
+          timestamp: new Date().toISOString()
+        })
+      }).catch(function(e) { console.log('JAVAS reporter:', e); });
+    } catch(e) {}
+  });
+  console.log('JAVAS Bug Reporter active for', PROJECT_ID);
+})();
+</script>
 </head>
 <body>
     <div class="bg-glow"></div>
